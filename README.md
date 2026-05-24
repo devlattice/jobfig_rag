@@ -144,15 +144,17 @@ docker build -t jobfit-rag-worker:latest -f Dockerfile.worker .
 
 For AWS production: replace MinIO with **S3**, Postgres with **RDS**, Redis with **ElastiCache**, Qdrant with **Qdrant Cloud** or self-hosted on EKS.
 
-## Next step: cv-generator integration
+## cv-generator integration (connected)
 
-The extension will call:
+The Chrome extension (`cv-generator` v0.11+) calls this API when **Engine = JobFit API**:
 
 1. `POST /jobs` with captured JD + resume
 2. Poll `GET /jobs/{id}` until `status=completed`
-3. Paste `professional_summary` and `experiences[]` into FlowCV
+3. Auto-paste `professional_summary` and `experiences[]` into FlowCV
 
-No ChatGPT tab required.
+**Setup:** start this stack (`./scripts/dev-up.sh`), then in the extension popup set API URL to `http://localhost:8000` and click **Save settings**.
+
+ChatGPT mode remains available as a fallback (Engine = ChatGPT).
 
 ## License
 
