@@ -1,0 +1,17 @@
+Senior Machine Learning Engineer
+
+We are hiring a Senior ML Engineer to build production LLM and RAG systems.
+
+Must-have:
+- Python, PyTorch
+- RAG pipelines and vector databases
+- FastAPI microservices
+- Kubernetes, Docker
+- Redis and background workers
+- AWS (S3)
+
+Nice-to-have:
+- LLM evaluation and guardrails
+- MLOps and observability
+
+You will deliver evidence-grounded AI applications with strong reliability and cost control.

@@ -1,0 +1,22 @@
+Michael Tang
+Senior Machine Learning Engineer
+
+Professional Summary
+ML engineer focused on production LLM systems, RAG, and cloud-native deployments.
+
+Experience
+
+Senior ML Engineer | CloudAI | 2022 – Present
+- Built production RAG pipeline serving document Q&A with Qdrant and FastAPI.
+- Deployed Celery workers on Kubernetes with Redis queue and autoscaling.
+- Optimized inference latency by 35% using caching and batching on AWS.
+
+ML Engineer | DataWorks | 2020 – 2022
+- Implemented PyTorch training pipelines for classification and ranking models.
+- Delivered Dockerized model APIs integrated with S3-backed data lake.
+
+Skills
+Python, PyTorch, FastAPI, Kubernetes, Docker, Redis, RAG, AWS, PostgreSQL
+
+Education
+M.S. Computer Science

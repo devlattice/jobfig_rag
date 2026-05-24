@@ -1,0 +1,38 @@
+[project]
+name = "jobfit-rag"
+version = "0.1.0"
+description = "Evidence-grounded JD-CV pipeline with RAG, Redis queue, and VectorDB"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "celery[redis]>=5.4.0",
+    "redis>=5.2.0",
+    "sqlalchemy>=2.0.36",
+    "psycopg2-binary>=2.9.10",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "httpx>=0.28.0",
+    "litellm>=1.55.0",
+    "qdrant-client>=1.12.0",
+    "boto3>=1.35.0",
+    "fastembed>=0.4.0",
+    "python-multipart>=0.0.17",
+    "tenacity>=9.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3.0", "ruff>=0.8.0"]
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["packages*", "apps*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
